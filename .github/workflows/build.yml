@@ -33,6 +33,6 @@ jobs:
           mv apache-drill-$DRILL_VERSION ~/drill
       - name: Start Drill
         run: |
-          screen -d -m JAVA_HOME=$JAVA_HOME_17_X64 PATH=$JAVA_HOME_17_X64/bin:$PATH ~/drill/bin/drill-embedded
+          screen -d -m ~/drill/bin/drill-embedded
           for i in {1..12}; do wget -O- -v http://127.0.0.1:8047/status && break || sleep 5; done
       - run: bundle exec rake test
