@@ -11,7 +11,7 @@ jobs:
           # TODO use archive
           # - ruby: 2.7
           #   drill: 1.18.0
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       DRILL_VERSION: ${{ matrix.drill }}
     steps:
